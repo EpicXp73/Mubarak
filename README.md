@@ -1,9 +1,8 @@
-# Mubarak | Full Stack Developer Portfolio
+# Mubarak 3D Portfolio
 
-3D personal portfolio website.
+This repository has been initialized for the **Mubarak 3D Portfolio** project.
 
-## Run locally
-Serve the repository root with any static HTTP server, then open the local address in a browser.
+> **Import status:** The ZIP archive was received and inspected, but the website source/build files and binary media assets have not yet been transferred. This repository is not currently a complete runnable copy of the portfolio.
 
-## Deployment
-Deploy the repository root to a static hosting provider. The website entry point is `index.html`.
+## Next step
+Complete the import of the project files, including the HTML entry point, JavaScript/CSS bundles, images, models, fonts, textures, and audio.
