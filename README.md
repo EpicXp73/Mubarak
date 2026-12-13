@@ -1,7 +1,9 @@
-# Mubarak 3D Portfolio
+# Mubarak | Full Stack Developer Portfolio
 
-Personal 3D portfolio website.
+3D personal portfolio website.
 
-## Deploy
+## Run locally
+Serve the repository root with any static HTTP server, then open the local address in a browser.
 
-This repository contains the built static website. Serve the repository root with any static web host (for example GitHub Pages).
+## Deployment
+Deploy the repository root to a static hosting provider. The website entry point is `index.html`.
